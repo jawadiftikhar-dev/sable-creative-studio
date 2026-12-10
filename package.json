@@ -1,0 +1,62 @@
+{
+  "name": "sable-creativestudio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Free premium Next.js creative studio website template with a full portfolio, case studies, blog, careers and resources. Built by Jawad Iftikhar.",
+  "homepage": "https://jawadiftikhar-dev.github.io/sable-creative-studio/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jawadiftikhar-dev/sable-creative-studio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jawadiftikhar-dev/sable-creative-studio/issues"
+  },
+  "author": "Jawad Iftikhar (https://www.jawadiftikhar.com)",
+  "license": "MIT",
+  "keywords": [
+    "nextjs",
+    "portfolio-website",
+    "free-website-template",
+    "creative-agency",
+    "tailwindcss",
+    "typescript",
+    "react",
+    "seo",
+    "github-pages"
+  ],
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run lint && npm run typecheck && npm run build",
+    "build:pages": "node scripts/build-pages.mjs",
+    "generate:resources": "node scripts/generate-resources.mjs",
+    "generate:og": "node scripts/generate-og.mjs",
+    "download:assets": "node scripts/download-assets.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "framer-motion": "^15.0.1",
+    "lucide-react": "^1.88.0",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tailwind-merge": "^3.7.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.1",
+    "pdf-lib": "^1.17.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
+  }
+}
