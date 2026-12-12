@@ -115,6 +115,10 @@ NEXT_PUBLIC_SITE_URL=https://your-domain.com
 SABLE_SUBMISSION_WEBHOOK_URL=
 ```
 
+## Assets and licences
+
+All website imagery, the Open Graph artwork, the site icon and the resource PDFs are included and ready to use. Imagery is original work created for this project by Jawad Iftikhar. See [`ASSET-LICENSES.md`](./ASSET-LICENSES.md) for the complete breakdown of image, font and icon licences.
+
 ## SEO
 
 The template includes per-page metadata, canonical URLs, Open Graph and Twitter images, JSON-LD structured data, breadcrumbs, sitemap, robots.txt and an RSS feed. It is ready to be indexed as a studio website or adapted as a free website template.
@@ -123,6 +127,8 @@ Search-friendly repo topics and metadata are configured on the GitHub repository
 
 ## Licence
 
-MIT. Free to use, adapt and build on. A credit is appreciated but not required.
+The source code is MIT licensed. Free to use, adapt and build on. A credit is appreciated but not required.
+
+Imagery and downloadable documents are © Jawad Iftikhar. Fonts and icons retain their own open-source licences. See [`ASSET-LICENSES.md`](./ASSET-LICENSES.md) for details.
 
 Designed and developed by **[Jawad Iftikhar](https://www.jawadiftikhar.com)**.
