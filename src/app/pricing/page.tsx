@@ -55,7 +55,7 @@ export default function PricingPage() {
         breadcrumbs={[{ label: "Pricing", href: "/pricing" }]}
         meta={[
           { label: "Engagements", value: "Sprint · Project · Partner" },
-          { label: "Starting from", value: "Rs 3,900,000" },
+          { label: "Starting from", value: "Rs 150,000" },
           { label: "Terms", value: "Milestones or monthly" },
           { label: "Taxes", value: "Excl. applicable taxes" },
         ]}

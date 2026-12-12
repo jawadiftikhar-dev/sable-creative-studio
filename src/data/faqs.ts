@@ -57,7 +57,7 @@ export const faqs: Faq[] = [
     category: "Pricing & timelines",
     question: "How much does a project cost?",
     answer:
-      "Engagements start around Rs 3,900,000 for a focused sprint. A full brand identity typically sits between Rs 11,000,000 and Rs 26,000,000, depending on scope. Digital product and website work is quoted separately. We publish starting points on our pricing page and give a fixed proposal after discovery.",
+      "Engagements start around Rs 150,000 for a focused sprint. A full brand identity typically sits between Rs 400,000 and Rs 950,000, depending on scope. Digital product and website work is quoted separately. We publish starting points on our pricing page and give a fixed proposal after discovery.",
   },
   {
     category: "Pricing & timelines",

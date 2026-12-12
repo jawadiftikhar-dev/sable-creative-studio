@@ -14,7 +14,7 @@ export const pricingPlans: PricingPlan[] = [
   {
     slug: "sprint",
     name: "Focused sprint",
-    price: "Rs 3.9m",
+    price: "Rs 150K",
     priceSuffix: "from",
     timeline: "2–4 weeks",
     description: "A sharp, senior team for one well-defined question or moment.",
@@ -31,7 +31,7 @@ export const pricingPlans: PricingPlan[] = [
   {
     slug: "studio-project",
     name: "Studio project",
-    price: "Rs 13.5m",
+    price: "Rs 650K",
     priceSuffix: "from",
     timeline: "8–14 weeks",
     description: "A complete brand, product or digital experience, end to end.",
@@ -49,7 +49,7 @@ export const pricingPlans: PricingPlan[] = [
   {
     slug: "embedded-partner",
     name: "Embedded partner",
-    price: "Rs 5.8m",
+    price: "Rs 300K",
     priceSuffix: "per month",
     timeline: "3-month minimum",
     description: "Reserved senior creative capacity, integrated with your team.",
@@ -108,8 +108,8 @@ export const comparisonGroups = [
 ];
 
 export const pricingAddOns = [
-  { name: "Naming sprint", price: "Rs 2.9m", description: "A focused naming process with legal screening support." },
-  { name: "Motion toolkit", price: "Rs 2.6m", description: "Brand motion principles, assets and production templates." },
-  { name: "Content system", price: "Rs 1.95m", description: "Editorial strategy, templates and a practical tone-of-voice guide." },
-  { name: "Accessibility audit", price: "Rs 1.6m", description: "A WCAG review of a live product or site, with prioritised fixes." },
+  { name: "Naming sprint", price: "Rs 250K", description: "A focused naming process with legal screening support." },
+  { name: "Motion toolkit", price: "Rs 200K", description: "Brand motion principles, assets and production templates." },
+  { name: "Content system", price: "Rs 175K", description: "Editorial strategy, templates and a practical tone-of-voice guide." },
+  { name: "Accessibility audit", price: "Rs 150K", description: "A WCAG review of a live product or site, with prioritised fixes." },
 ];

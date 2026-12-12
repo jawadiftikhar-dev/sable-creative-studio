@@ -50,7 +50,7 @@ export default function ServicesPage() {
         meta={[
           { label: "Disciplines", value: "Six, connected" },
           { label: "Ways to engage", value: "Sprint · Project · Partner" },
-          { label: "Starting from", value: "Rs 3,900,000" },
+          { label: "Starting from", value: "Rs 150,000" },
           { label: "Where", value: "Islamabad, Pakistan · Remote" },
         ]}
       />
