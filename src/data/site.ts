@@ -1,6 +1,6 @@
 export const siteConfig = {
   name: "Sable",
-  legalName: "Sable Creative Studio B.V.",
+  legalName: "Sable Creative Studio (Pvt.) Ltd.",
   tagline: "Independent creative studio",
   githubRepo: "https://github.com/jawadiftikhar-dev/sable-creative-studio",
   liveDemo: "https://jawadiftikhar-dev.github.io/sable-creative-studio/",
@@ -10,22 +10,16 @@ export const siteConfig = {
     email: "hello@jawadiftikhar.com",
   },
   description:
-    "Sable is an independent creative studio building distinctive brands, digital products and experiences for ambitious organisations.",
-  email: "hello@sable.studio",
-  newBusinessEmail: "newbusiness@sable.studio",
-  phone: "+31 20 240 8840",
+    "Sable is an independent creative studio based in Islamabad, Pakistan, building distinctive brands, digital products and experiences for ambitious organisations.",
+  email: "hello@jawadiftikhar.com",
+  newBusinessEmail: "hello@jawadiftikhar.com",
+  phone: "+92 307 698 7496",
   offices: [
     {
-      city: "Amsterdam",
-      address: "Herengracht 420, 1017 BZ",
-      country: "The Netherlands",
-      timezone: "CET",
-    },
-    {
-      city: "New York",
-      address: "110 Greene Street, New York, NY 10012",
-      country: "United States",
-      timezone: "ET",
+      city: "Islamabad",
+      address: "Blue Area, Islamabad 44000",
+      country: "Pakistan",
+      timezone: "PKT",
     },
   ],
   socials: [

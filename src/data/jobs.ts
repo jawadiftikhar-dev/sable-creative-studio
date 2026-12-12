@@ -19,10 +19,10 @@ export const jobs: Job[] = [
     slug: "senior-brand-designer",
     title: "Senior Brand Designer",
     team: "Design",
-    location: "Amsterdam",
+    location: "Islamabad",
     workplace: "Hybrid",
     type: "Full-time",
-    salary: "€55,000 – €75,000",
+    salary: "Rs 300,000 – Rs 500,000 / month",
     summary:
       "Lead identity projects from first territory to final system, with real ownership of the craft.",
     description:
@@ -39,7 +39,7 @@ export const jobs: Job[] = [
       "A portfolio demonstrating distinctive, systematic identities",
       "Strong typographic and art-direction skills",
       "Comfort presenting to senior clients",
-      "Fluency in English; Dutch is a plus but not required",
+      "Fluency in English; Urdu is a plus but not required",
     ],
     niceToHave: [
       "Motion or 3D skills",
@@ -52,10 +52,10 @@ export const jobs: Job[] = [
     slug: "product-designer",
     title: "Product Designer",
     team: "Digital",
-    location: "New York",
+    location: "Islamabad",
     workplace: "Hybrid",
     type: "Full-time",
-    salary: "$105,000 – $135,000",
+    salary: "Rs 400,000 – Rs 650,000 / month",
     summary:
       "Shape complex digital products with research rigour, strong interaction design and a systems mindset.",
     description:
@@ -85,10 +85,10 @@ export const jobs: Job[] = [
     slug: "strategy-director",
     title: "Strategy Director",
     team: "Strategy",
-    location: "Amsterdam",
+    location: "Islamabad",
     workplace: "Hybrid",
     type: "Full-time",
-    salary: "€85,000 – €110,000",
+    salary: "Rs 600,000 – Rs 900,000 / month",
     summary:
       "Lead complex strategy engagements and help shape the intellectual direction of the studio.",
     description:
@@ -110,7 +110,7 @@ export const jobs: Job[] = [
     niceToHave: [
       "Agency leadership experience",
       "Research training",
-      "Dutch or another European language",
+      "Urdu or another regional language",
     ],
     posted: "2026-10-28",
   },
@@ -119,9 +119,9 @@ export const jobs: Job[] = [
     title: "Motion Designer",
     team: "Design",
     location: "Remote",
-    workplace: "Remote (Europe or US time zones)",
+    workplace: "Remote (Pakistan time zones)",
     type: "Contract",
-    salary: "€450 – €600 / day",
+    salary: "Rs 20,000 – Rs 35,000 / day",
     summary:
       "Create motion systems, brand idents and content toolkits that feel like they belong to the identity.",
     description:
@@ -151,10 +151,10 @@ export const jobs: Job[] = [
     slug: "design-engineer",
     title: "Design Engineer",
     team: "Digital",
-    location: "New York",
+    location: "Islamabad",
     workplace: "Hybrid",
     type: "Full-time",
-    salary: "$115,000 – $145,000",
+    salary: "Rs 450,000 – Rs 700,000 / month",
     summary:
       "Bridge design and engineering to build expressive, accessible, fast web experiences.",
     description:

@@ -38,9 +38,9 @@ export default function TeamPage() {
         breadcrumbs={[{ label: "Team", href: "/team" }]}
         meta={[
           { label: "Team", value: `${team.length} people` },
-          { label: "Studios", value: "Amsterdam · New York" },
+          { label: "Studio", value: "Islamabad, Pakistan" },
           { label: "Remote", value: "Where it works" },
-          { label: "Languages", value: "Many, English common" },
+          { label: "Languages", value: "English · Urdu · more" },
         ]}
       />
 

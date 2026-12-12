@@ -15,7 +15,7 @@ export const faqs: Faq[] = [
     category: "Working together",
     question: "Do you work internationally?",
     answer:
-      "Yes. We are based in Amsterdam and New York and work across time zones. We have delivered projects across Europe, North America, the Middle East and Australia. Most collaboration happens remotely, with focused workshops in person when they add value.",
+      "Yes. We are based in Islamabad, Pakistan, and work across time zones. We have delivered projects across Pakistan, the Gulf, Europe and North America. Most collaboration happens remotely, with focused workshops in person when they add value.",
   },
   {
     category: "Working together",
@@ -57,7 +57,7 @@ export const faqs: Faq[] = [
     category: "Pricing & timelines",
     question: "How much does a project cost?",
     answer:
-      "Engagements start around €12,000 for a focused sprint. A full brand identity typically sits between €35,000 and €80,000, depending on scope. Digital product and website work is quoted separately. We publish starting points on our pricing page and give a fixed proposal after discovery.",
+      "Engagements start around Rs 3,900,000 for a focused sprint. A full brand identity typically sits between Rs 11,000,000 and Rs 26,000,000, depending on scope. Digital product and website work is quoted separately. We publish starting points on our pricing page and give a fixed proposal after discovery.",
   },
   {
     category: "Pricing & timelines",

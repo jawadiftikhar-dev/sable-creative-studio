@@ -70,10 +70,7 @@ export default async function JobPage({ params }: { params: Promise<{ slug: stri
     ...(job.workplace.startsWith("Remote")
       ? {
           jobLocationType: "TELECOMMUTE",
-          applicantLocationRequirements: [
-            { "@type": "Country", name: "Netherlands" },
-            { "@type": "Country", name: "United States" },
-          ],
+          applicantLocationRequirements: [{ "@type": "Country", name: "Pakistan" }],
         }
       : {
           jobLocation: {

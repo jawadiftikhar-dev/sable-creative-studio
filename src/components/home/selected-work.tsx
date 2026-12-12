@@ -205,7 +205,7 @@ export function SelectedWork({ projects }: { projects: Project[] }) {
             </div>
 
             <p className="mt-6 max-w-sm text-[0.62rem] leading-relaxed text-white/50">
-              Archive 2012–2026 · Amsterdam and New York. Full project stories live in the case
+              Archive 2012–2026 · Islamabad, Pakistan. Full project stories live in the case
               studies.
             </p>
           </div>

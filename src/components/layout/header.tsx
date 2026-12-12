@@ -302,7 +302,7 @@ export function Header() {
                 </a>
                 <div className="flex flex-wrap items-center justify-between gap-3 text-[0.65rem] tracking-[0.08em] text-muted uppercase">
                   <a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a>
-                  <span>Amsterdam · New York</span>
+                  <span>Islamabad · Pakistan</span>
                 </div>
               </div>
             </div>

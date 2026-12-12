@@ -20,14 +20,14 @@ export const legalDocuments: LegalDocument[] = [
     description: "How Sable collects, uses and protects personal information.",
     updated: "1 November 2026",
     intro: [
-      "This policy explains how Sable Creative Studio B.V. and its affiliates handle personal information when you visit our website, contact us or work with us.",
-      "We keep it short where we can and specific where it matters. If anything is unclear, write to privacy@sable.studio.",
+      "This policy explains how Sable Creative Studio (Pvt.) Ltd. and its affiliates handle personal information when you visit our website, contact us or work with us.",
+      "We keep it short where we can and specific where it matters. If anything is unclear, write to hello@jawadiftikhar.com.",
     ],
     sections: [
       {
         title: "Who we are",
         paragraphs: [
-          "Sable Creative Studio B.V. is registered in the Netherlands at Herengracht 420, 1017 BZ Amsterdam. We are the controller of personal data collected through this website and the processor of certain data shared with us by clients under contract.",
+          "Sable Creative Studio (Pvt.) Ltd. is registered in Pakistan at Blue Area, Islamabad 44000. We are the controller of personal data collected through this website and the processor of certain data shared with us by clients under contract.",
         ],
       },
       {
@@ -53,7 +53,7 @@ export const legalDocuments: LegalDocument[] = [
       {
         title: "Legal bases",
         paragraphs: [
-          "Where European data protection law applies, we rely on one or more of: your consent; the performance of a contract; compliance with a legal obligation; or our legitimate interests in running and improving a creative studio, provided those interests are not overridden by your rights.",
+          "Where data protection law applies, we rely on one or more of: your consent; the performance of a contract; compliance with a legal obligation; or our legitimate interests in running and improving a creative studio, provided those interests are not overridden by your rights.",
         ],
       },
       {
@@ -71,7 +71,7 @@ export const legalDocuments: LegalDocument[] = [
       {
         title: "International transfers",
         paragraphs: [
-          "Some providers may process data outside the European Economic Area. Where required, we use appropriate safeguards such as European Commission Standard Contractual Clauses and assess the protections available.",
+          "Some providers may process data outside Pakistan. Where required, we use appropriate safeguards such as standard contractual clauses and assess the protections available.",
         ],
       },
       {
@@ -83,7 +83,7 @@ export const legalDocuments: LegalDocument[] = [
       {
         title: "Your rights",
         paragraphs: [
-          "Depending on where you live, you may have the right to access, correct, delete, restrict or object to processing, to data portability, and to withdraw consent. To exercise a right, email privacy@sable.studio. You can also complain to your local data protection authority, in the Netherlands the Autoriteit Persoonsgegevens.",
+          "Depending on where you live, you may have the right to access, correct, delete, restrict or object to processing, to data portability, and to withdraw consent. To exercise a right, email hello@jawadiftikhar.com with “Privacy request” in the subject. You can also complain to the relevant data protection authority in your country.",
         ],
       },
       {
@@ -101,7 +101,7 @@ export const legalDocuments: LegalDocument[] = [
       {
         title: "Changes and contact",
         paragraphs: [
-          "We may update this policy when our practices change. The date above shows the latest version. Questions or requests: privacy@sable.studio, or write to us at Herengracht 420, 1017 BZ Amsterdam, The Netherlands.",
+          "We may update this policy when our practices change. The date above shows the latest version. Questions or requests: hello@jawadiftikhar.com, or write to us at Blue Area, Islamabad 44000, Pakistan.",
         ],
       },
     ],
@@ -112,7 +112,7 @@ export const legalDocuments: LegalDocument[] = [
     description: "The terms that apply to use of the Sable website and our services.",
     updated: "1 November 2026",
     intro: [
-      "These terms apply to your use of this website. Professional services are governed by the written proposal or master agreement signed with Sable Creative Studio B.V.",
+      "These terms apply to your use of this website. Professional services are governed by the written proposal or master agreement signed with Sable Creative Studio (Pvt.) Ltd.",
       "If there is a conflict between these terms and a signed agreement, the signed agreement wins.",
     ],
     sections: [
@@ -146,7 +146,7 @@ export const legalDocuments: LegalDocument[] = [
       {
         title: "Fees and payment",
         paragraphs: [
-          "Projects are invoiced according to the signed agreement, usually with an initial deposit. Invoices are payable within 14 days unless agreed otherwise. Late payment may pause work and incur statutory interest. All fees are exclusive of VAT and other applicable taxes.",
+          "Projects are invoiced according to the signed agreement, usually with an initial deposit. Invoices are payable within 14 days unless agreed otherwise. Late payment may pause work and incur statutory interest. All fees are exclusive of applicable taxes.",
         ],
       },
       {
@@ -188,7 +188,7 @@ export const legalDocuments: LegalDocument[] = [
       {
         title: "Governing law",
         paragraphs: [
-          "These website terms are governed by the laws of the Netherlands, and the courts of Amsterdam have jurisdiction, without prejudice to mandatory consumer protections. Questions: hello@sable.studio.",
+          "These website terms are governed by the laws of Pakistan, and the courts of Islamabad have jurisdiction, without prejudice to mandatory consumer protections. Questions: hello@jawadiftikhar.com.",
         ],
       },
     ],

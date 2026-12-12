@@ -50,8 +50,7 @@ export function Footer() {
         <div className="flex flex-col gap-3 border-b border-line py-5 text-[0.58rem] font-medium tracking-[0.1em] text-muted uppercase sm:flex-row sm:items-center sm:justify-between">
           <p>Sable · Independent creative studio · Est. 2012</p>
           <div className="flex flex-wrap gap-x-5 gap-y-1">
-            <span>Amsterdam</span>
-            <span>New York</span>
+            <span>Islamabad, Pakistan</span>
             <span>Working worldwide</span>
           </div>
         </div>
@@ -77,7 +76,7 @@ export function Footer() {
               >
                 {siteConfig.phone}
               </a>
-              <span>Mon–Fri · 09:00–18:00 CET</span>
+              <span>Mon–Fri · 09:00–18:00 PKT</span>
             </div>
             <div className="mt-8 flex flex-wrap gap-5 text-[0.62rem] font-medium tracking-[0.1em] text-muted uppercase">
               {siteConfig.socials.map((social) => (
@@ -219,7 +218,7 @@ export function Footer() {
             <span className="mb-2 hidden max-w-[9rem] text-right text-[0.56rem] leading-relaxed tracking-[0.08em] text-muted uppercase lg:mb-4 lg:block">
               Independent creative studio
               <br />
-              Amsterdam · New York
+              Islamabad · Pakistan
             </span>
           </div>
 

@@ -42,7 +42,7 @@ export default function ClientsPage() {
           { label: "Client relationships", value: "Some since 2016" },
           { label: "Partner network", value: "Specialists, not resellers" },
           { label: "Sectors", value: "8 practices" },
-          { label: "Geography", value: "Europe · North America" },
+          { label: "Geography", value: "Pakistan · South Asia · Worldwide" },
         ]}
       />
 

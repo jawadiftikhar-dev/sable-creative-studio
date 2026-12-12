@@ -13,7 +13,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata: Metadata = pageMetadata({
   title: "About the studio",
   description:
-    "Sable is an independent creative studio in Amsterdam and New York. Read our story, mission, values and the culture behind the work.",
+    "Sable is an independent creative studio in Islamabad, Pakistan. Read our story, mission, values and the culture behind the work.",
   path: "/about",
 });
 
@@ -62,8 +62,8 @@ export default function AboutPage() {
         description="We are an independent studio of strategists, designers, writers and builders. Small on purpose, serious about the work, generous with ideas."
         breadcrumbs={[{ label: "About", href: "/about" }]}
         meta={[
-          { label: "Founded", value: "2012, Amsterdam" },
-          { label: "Studios", value: "Amsterdam · New York" },
+          { label: "Founded", value: "2012, Islamabad" },
+          { label: "Studio", value: "Islamabad, Pakistan" },
           { label: "Team", value: "Eight, and growing" },
           { label: "Ownership", value: "Independent" },
         ]}
@@ -91,10 +91,11 @@ export default function AboutPage() {
               <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:mt-16 lg:max-w-4xl">
                 <Reveal delay={0.05}>
                   <p className="text-sm leading-relaxed text-muted">
-                    Sable was founded in Amsterdam in 2012 by Amara Okafor. The early work was
+                    Sable was founded in Islamabad in 2012 by Amara Okafor. The early work was
                     mostly cultural organisations and small companies with big ambitions. Word
-                    travelled, and the studio grew carefully. In 2019 we opened a second base in
-                    New York.
+                    travelled, and the studio grew carefully. In 2019 we expanded into a larger
+                    studio in Islamabad and began working with remote collaborators across
+                    Pakistan.
                   </p>
                 </Reveal>
                 <Reveal delay={0.1}>
@@ -110,14 +111,14 @@ export default function AboutPage() {
                   <div className="relative aspect-[16/10] overflow-hidden bg-surface">
                     <Image
                       src="/images/studio/workspace.jpg"
-                      alt="The Sable studio workspace in Amsterdam"
+                      alt="The Sable studio workspace in Islamabad"
                       fill
                       sizes="(min-width: 1024px) 55vw, 100vw"
                       className="object-cover"
                     />
                   </div>
                   <p className="mt-2 text-[0.6rem] tracking-[0.08em] text-muted uppercase">
-                    The Amsterdam studio, Herengracht.
+                    The Sable studio, Islamabad.
                   </p>
                 </Reveal>
                 <Reveal delay={0.1} className="sm:col-span-4 sm:pt-20">

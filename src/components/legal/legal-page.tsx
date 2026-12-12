@@ -28,8 +28,8 @@ export function LegalPage({
         meta={[
           { label: "Updated", value: document.updated },
           { label: "Applies to", value: "sable.studio and our services" },
-          { label: "Entity", value: "Sable Creative Studio B.V." },
-          { label: "Jurisdiction", value: "The Netherlands" },
+          { label: "Entity", value: "Sable Creative Studio (Pvt.) Ltd." },
+          { label: "Jurisdiction", value: "Pakistan" },
         ]}
       />
 
@@ -61,8 +61,11 @@ export function LegalPage({
                 <div className="mt-8 border-t border-line pt-5 text-xs leading-relaxed text-muted">
                   Questions about this document?
                   <br />
-                  <a href="mailto:legal@sable.studio" className="text-ink underline underline-offset-2">
-                    legal@sable.studio
+                  <a
+                    href="mailto:hello@jawadiftikhar.com?subject=Legal%20question"
+                    className="text-ink underline underline-offset-2"
+                  >
+                    hello@jawadiftikhar.com
                   </a>
                 </div>
                 <div className="mt-6 flex flex-col gap-2 border-t border-line pt-5 text-[0.58rem] tracking-[0.08em] text-muted uppercase">

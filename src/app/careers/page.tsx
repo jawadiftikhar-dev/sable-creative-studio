@@ -45,7 +45,7 @@ export default function CareersPage() {
         meta={[
           { label: "Open roles", value: `${jobs.length} positions` },
           { label: "Team", value: "8 people" },
-          { label: "Studios", value: "Amsterdam · New York" },
+          { label: "Studios", value: "Islamabad · Remote" },
           { label: "Working", value: "Hybrid · Remote · Contract" },
         ]}
       />

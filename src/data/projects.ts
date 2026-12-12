@@ -300,7 +300,7 @@ export const projects: Project[] = [
     services: ["Visual identity", "Web experiences", "Motion & content"],
     summary: "A science museum brand that invites curiosity instead of demanding attention.",
     intro:
-      "Orbit is a museum of science and culture in Copenhagen. We created a playful, intelligent identity and a digital experience that makes a visit feel like the beginning of a question.",
+      "Orbit is a museum of science and culture in Islamabad. We created a playful, intelligent identity and a digital experience that makes a visit feel like the beginning of a question.",
     challenge:
       "The museum wanted to attract younger audiences without alienating long-standing members. Its identity was charming but difficult to apply, and its website buried the most exciting content behind a bland exhibition listing.",
     approach:

@@ -174,7 +174,7 @@ function StudioMenu({ menu, onNavigate }: MegaMenuProps) {
             </span>
           </div>
           <div className="mt-3 flex items-center justify-between text-[0.52rem] tracking-[0.08em] text-white/35 uppercase">
-            <span>Amsterdam / New York</span>
+            <span>Islamabad, Pakistan</span>
             <span>Est. 2012</span>
           </div>
         </div>

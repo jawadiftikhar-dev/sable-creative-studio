@@ -50,7 +50,7 @@ export default function HomePage() {
                   />
                 </div>
                 <p className="mt-3 max-w-xs text-[0.62rem] leading-relaxed text-muted">
-                  Amsterdam and New York. Senior people, close collaboration, no hand-offs.
+                  Islamabad, Pakistan. Senior people, close collaboration, no hand-offs.
                 </p>
               </Reveal>
             </div>

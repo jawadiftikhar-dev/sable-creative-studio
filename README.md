@@ -10,6 +10,8 @@ This is a **free website template you can download, customise and deploy** for y
 
 ## Want this website customised for your business?
 
+Based in Islamabad, Pakistan and available worldwide.
+
 If you want a fully customised business portfolio or any website with premium design, full integrations, CMS, booking, payments, CRM or whatever your business needs, I can build it for you.
 
 - **Hire me:** [jawadiftikhar.com#contact](https://www.jawadiftikhar.com#contact)

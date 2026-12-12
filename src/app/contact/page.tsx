@@ -12,7 +12,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata: Metadata = pageMetadata({
   title: "Contact",
   description:
-    "Start a project with Sable or ask a question. Offices in Amsterdam and New York, working worldwide.",
+    "Start a project with Sable or ask a question. Based in Islamabad, Pakistan, working worldwide.",
   path: "/contact",
   image: "/images/studio/desk.jpg",
 });
@@ -20,7 +20,7 @@ export const metadata: Metadata = pageMetadata({
 const enquiryRoutes = [
   { label: "New business", email: siteConfig.newBusinessEmail, note: "Projects, partnerships, pitches." },
   { label: "General", email: siteConfig.email, note: "Everything else, including press." },
-  { label: "Careers", email: "careers@sable.studio", note: "Roles, fellowships, introductions." },
+  { label: "Careers", email: siteConfig.email, note: "Roles, fellowships, introductions." },
 ];
 
 export default function ContactPage() {
@@ -40,8 +40,8 @@ export default function ContactPage() {
         breadcrumbs={[{ label: "Contact", href: "/contact" }]}
         meta={[
           { label: "Response", value: "1–2 working days" },
-          { label: "Amsterdam", value: "CET / CEST" },
-          { label: "New York", value: "ET" },
+          { label: "Studio", value: "Islamabad, Pakistan" },
+          { label: "Timezone", value: "PKT · UTC+5" },
           { label: "Working", value: "Worldwide, remotely" },
         ]}
       />
@@ -83,7 +83,7 @@ export default function ContactPage() {
                         <span className="block text-[0.58rem] tracking-[0.1em] text-muted uppercase">
                           Studio hours
                         </span>
-                        <span className="mt-1 block text-sm">Mon–Fri, 09:00–18:00</span>
+                        <span className="mt-1 block text-sm">Mon–Fri, 09:00–18:00 PKT</span>
                       </span>
                     </div>
                   </div>

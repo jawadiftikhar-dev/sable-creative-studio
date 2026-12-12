@@ -51,7 +51,7 @@ export default function IndustriesPage() {
           { label: "Sectors", value: "8 active practices" },
           { label: "Projects", value: "Across 11 countries" },
           { label: "Ways in", value: "Brand · Product · Digital" },
-          { label: "Team", value: "Amsterdam · New York" },
+          { label: "Team", value: "Islamabad, Pakistan" },
         ]}
       />
 

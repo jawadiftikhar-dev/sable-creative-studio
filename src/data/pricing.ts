@@ -14,7 +14,7 @@ export const pricingPlans: PricingPlan[] = [
   {
     slug: "sprint",
     name: "Focused sprint",
-    price: "€12k",
+    price: "Rs 3.9m",
     priceSuffix: "from",
     timeline: "2–4 weeks",
     description: "A sharp, senior team for one well-defined question or moment.",
@@ -31,7 +31,7 @@ export const pricingPlans: PricingPlan[] = [
   {
     slug: "studio-project",
     name: "Studio project",
-    price: "€42k",
+    price: "Rs 13.5m",
     priceSuffix: "from",
     timeline: "8–14 weeks",
     description: "A complete brand, product or digital experience, end to end.",
@@ -49,7 +49,7 @@ export const pricingPlans: PricingPlan[] = [
   {
     slug: "embedded-partner",
     name: "Embedded partner",
-    price: "€18k",
+    price: "Rs 5.8m",
     priceSuffix: "per month",
     timeline: "3-month minimum",
     description: "Reserved senior creative capacity, integrated with your team.",
@@ -108,8 +108,8 @@ export const comparisonGroups = [
 ];
 
 export const pricingAddOns = [
-  { name: "Naming sprint", price: "€9k", description: "A focused naming process with legal screening support." },
-  { name: "Motion toolkit", price: "€8k", description: "Brand motion principles, assets and production templates." },
-  { name: "Content system", price: "€6k", description: "Editorial strategy, templates and a practical tone-of-voice guide." },
-  { name: "Accessibility audit", price: "€5k", description: "A WCAG review of a live product or site, with prioritised fixes." },
+  { name: "Naming sprint", price: "Rs 2.9m", description: "A focused naming process with legal screening support." },
+  { name: "Motion toolkit", price: "Rs 2.6m", description: "Brand motion principles, assets and production templates." },
+  { name: "Content system", price: "Rs 1.95m", description: "Editorial strategy, templates and a practical tone-of-voice guide." },
+  { name: "Accessibility audit", price: "Rs 1.6m", description: "A WCAG review of a live product or site, with prioritised fixes." },
 ];

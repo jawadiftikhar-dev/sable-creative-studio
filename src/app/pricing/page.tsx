@@ -55,9 +55,9 @@ export default function PricingPage() {
         breadcrumbs={[{ label: "Pricing", href: "/pricing" }]}
         meta={[
           { label: "Engagements", value: "Sprint · Project · Partner" },
-          { label: "Starting from", value: "€12,000" },
+          { label: "Starting from", value: "Rs 3,900,000" },
           { label: "Terms", value: "Milestones or monthly" },
-          { label: "Taxes", value: "Excl. VAT" },
+          { label: "Taxes", value: "Excl. applicable taxes" },
         ]}
       />
 
@@ -148,9 +148,9 @@ export default function PricingPage() {
             ))}
           </div>
           <p className="mt-6 max-w-3xl text-[0.65rem] leading-relaxed text-muted">
-            All figures are starting points in EUR, excluding VAT and third-party costs such as
-            fonts, photography, media or hosting. A written proposal confirms scope, team, timing
-            and investment before work begins.
+            All figures are starting points in PKR (Rs), excluding applicable taxes and
+            third-party costs such as fonts, photography, media or hosting. A written proposal
+            confirms scope, team, timing and investment before work begins.
           </p>
         </div>
       </section>

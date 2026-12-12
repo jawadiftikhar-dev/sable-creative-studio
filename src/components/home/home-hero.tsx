@@ -32,9 +32,7 @@ export function HomeHero() {
         <div className="flex flex-wrap items-start justify-between gap-4 border-b border-line pb-5">
           <p className="eyebrow">Independent creative studio</p>
           <div className="flex items-center gap-4 text-[0.62rem] font-medium tracking-[0.12em] text-muted uppercase">
-            <span>Amsterdam</span>
-            <span className="size-1 rounded-full bg-muted/50" />
-            <span>New York</span>
+            <span>Islamabad, Pakistan</span>
             <span className="hidden sm:inline">Est. 2012</span>
           </div>
         </div>

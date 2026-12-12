@@ -44,7 +44,7 @@ export function CtaSection({
               {eyebrow}
             </span>
             <span className="text-[0.65rem] font-medium tracking-[0.16em] text-white/40 uppercase">
-              Amsterdam · New York
+              Islamabad · Pakistan
             </span>
           </div>
         </Reveal>
